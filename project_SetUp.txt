@@ -1,0 +1,4 @@
+create virtual  --> python -m venv venv
+install dependices --> 
+pip install pandas numpy matplotlib seaborn
+pip install geopandas rasterio xarray netCDF4
